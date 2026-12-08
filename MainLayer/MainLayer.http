@@ -1,0 +1,21 @@
+@MainLayer_HostAddress = http://localhost:4000
+
+GET {{MainLayer_HostAddress}}/keepalive
+Accept: application/json
+
+###
+
+GET {{MainLayer_HostAddress}}/health
+Accept: application/json
+
+###
+
+GET {{MainLayer_HostAddress}}/api/queries/gym-state
+Accept: application/json
+
+###
+
+GET {{MainLayer_HostAddress}}/api/quartz/status
+Accept: application/json
+
+###

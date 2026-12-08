@@ -1,0 +1,27 @@
+﻿CREATE TABLE dbo.Staff (
+    Id NVARCHAR(40) PRIMARY KEY,
+    Role NVARCHAR(20) NOT NULL,
+    Name NVARCHAR(120) NOT NULL,
+    Title NVARCHAR(160) NOT NULL,
+    Phone NVARCHAR(40) NOT NULL,
+    Email NVARCHAR(120) NOT NULL,
+    Shift NVARCHAR(80) NOT NULL,
+    Specialty NVARCHAR(200) NOT NULL,
+    ExperienceYears INT NOT NULL,
+    Rating FLOAT NOT NULL,
+    BaseSalary INT NOT NULL,
+    Commission INT NOT NULL,
+    Deductions INT NOT NULL,
+    OnDuty BIT NOT NULL DEFAULT 0,
+    SessionsCompletedMonth INT NOT NULL DEFAULT 0,
+    AvatarInitials NVARCHAR(8) NOT NULL,
+    OpenLocationAllowed BIT NOT NULL DEFAULT 0,
+    [CreatedAt]    DATETIME2      NOT NULL DEFAULT (SYSUTCDATETIME()),
+    [CreatedBy]    NVARCHAR(100)  NOT NULL DEFAULT ('SYSTEM'),
+    [ModifiedDate] DATETIME2      NULL,
+    [ModifiedBy]   NVARCHAR(100)  NULL,
+    [DeletedBy]    NVARCHAR(100)  NULL,
+    [DeletedDate]  DATETIME2      NULL,
+    [IsDeleted]    BIT            NOT NULL DEFAULT ((0))
+);
+
